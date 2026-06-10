@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 5432,
+  "database": "etldb",
+  "user": "postgres",
+  "password": "postgres"
+}

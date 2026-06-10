@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: realtime-etl-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: etldb
+    ports:
+      - "5432:5432"
+    volumes:
+      # Schema is applied automatically the first time the data volume is created.
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d etldb"]
+      interval: 3s
+      timeout: 3s
+      retries: 10

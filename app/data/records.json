@@ -1,0 +1,550 @@
+[
+  {
+    "id": 1,
+    "name": "User_1",
+    "email": "user1@example.com",
+    "score": 252.42,
+    "status": "deleted",
+    "created_at": "2026-03-13T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "User_2",
+    "email": "user2@example.com",
+    "score": 549.86,
+    "status": "deleted",
+    "created_at": "2026-10-30T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "User_3",
+    "status": "inactive"
+  },
+  {
+    "id": 4,
+    "name": "User_4",
+    "email": "user4@example.com",
+    "score": 36.27,
+    "status": "active",
+    "created_at": "2026-04-12T00:00:00Z"
+  },
+  {
+    "id": 5,
+    "name": "User_5",
+    "email": "user5@example.com",
+    "score": 228.21,
+    "status": "deleted",
+    "created_at": "2026-10-29T00:00:00Z"
+  },
+  {
+    "id": 6,
+    "name": "User_6",
+    "email": "user6@example.com",
+    "status": "active"
+  },
+  {
+    "id": 7,
+    "name": "User_7",
+    "email": "user7@example.com",
+    "score": 163.91,
+    "status": "active",
+    "created_at": "2026-06-22T00:00:00Z"
+  },
+  {
+    "id": 8,
+    "name": "User_8",
+    "email": "user8@example.com",
+    "score": 848.93,
+    "status": "active",
+    "created_at": "2026-11-06T00:00:00Z"
+  },
+  {
+    "id": 9,
+    "name": "User_9",
+    "email": "user9@example.com",
+    "score": 540.81,
+    "status": "active",
+    "created_at": "2026-07-13T00:00:00Z"
+  },
+  {
+    "id": 10,
+    "name": "User_10",
+    "email": "user10@example.com",
+    "score": 622.27,
+    "status": "active",
+    "created_at": "2026-07-05T00:00:00Z"
+  },
+  {
+    "id": 11,
+    "name": "User_11",
+    "email": "user11@example.com",
+    "score": 664.58,
+    "status": "pending",
+    "created_at": "2026-05-29T00:00:00Z"
+  },
+  {
+    "id": 12,
+    "name": "User_12",
+    "email": "user12@example.com",
+    "score": 386.29,
+    "status": "active",
+    "created_at": "2026-08-21T00:00:00Z"
+  },
+  {
+    "id": 13,
+    "name": "User_13",
+    "email": "user13@example.com",
+    "score": 361.68,
+    "status": "deleted",
+    "created_at": "2026-12-10T00:00:00Z"
+  },
+  {
+    "id": 14,
+    "name": "User_14",
+    "email": "user14@example.com",
+    "score": 80.68,
+    "status": "active",
+    "created_at": "2026-11-22T00:00:00Z"
+  },
+  {
+    "id": 15,
+    "name": "User_15",
+    "email": "user15@example.com",
+    "score": 467.59,
+    "status": "active",
+    "created_at": "2026-05-19T00:00:00Z"
+  },
+  {
+    "id": 16,
+    "name": "User_16",
+    "email": "user16@example.com",
+    "score": 331.01,
+    "status": "deleted",
+    "created_at": "2026-01-29T00:00:00Z"
+  },
+  {
+    "id": 17,
+    "name": "User_17",
+    "email": "user17@example.com",
+    "score": 407.11,
+    "status": "active",
+    "created_at": "2026-02-03T00:00:00Z"
+  },
+  {
+    "id": 18,
+    "name": "User_18",
+    "email": "user18@example.com",
+    "score": 720.66,
+    "status": "active",
+    "created_at": "2026-04-19T00:00:00Z"
+  },
+  {
+    "id": 19,
+    "name": "User_19",
+    "email": "user19@example.com",
+    "score": 646.36,
+    "status": "deleted",
+    "created_at": "2026-03-15T00:00:00Z"
+  },
+  {
+    "id": 20,
+    "name": "User_20",
+    "email": "user20@example.com",
+    "score": 543.53,
+    "status": "active",
+    "created_at": "2026-10-27T00:00:00Z"
+  },
+  {
+    "id": 21,
+    "name": "User_21",
+    "email": "user21@example.com",
+    "score": 227.11,
+    "status": "inactive",
+    "created_at": "2026-03-12T00:00:00Z"
+  },
+  {
+    "id": 22,
+    "name": "User_22",
+    "email": "user22@example.com",
+    "score": 862.41,
+    "status": "pending",
+    "created_at": "2026-03-20T00:00:00Z"
+  },
+  {
+    "id": 23,
+    "name": "User_23",
+    "email": "user23@example.com",
+    "score": 600.39,
+    "status": "deleted",
+    "created_at": "2026-07-17T00:00:00Z"
+  },
+  {
+    "id": 24,
+    "name": "User_24",
+    "email": "user24@example.com",
+    "score": 258.87,
+    "status": "inactive",
+    "created_at": "2026-10-11T00:00:00Z"
+  },
+  {
+    "id": 25,
+    "name": "User_25",
+    "email": "user25@example.com",
+    "score": 885.85,
+    "status": "active",
+    "created_at": "2026-05-17T00:00:00Z"
+  },
+  {
+    "id": 26,
+    "name": "User_26",
+    "email": "user26@example.com",
+    "score": 166.56,
+    "status": "deleted",
+    "created_at": "2026-01-02T00:00:00Z"
+  },
+  {
+    "id": 27,
+    "name": "User_27",
+    "email": "user27@example.com",
+    "score": 505.53,
+    "status": "deleted",
+    "created_at": "2026-04-02T00:00:00Z"
+  },
+  {
+    "id": 28,
+    "name": "User_28",
+    "email": "user28@example.com",
+    "score": 305.43,
+    "status": "pending",
+    "created_at": "2026-11-24T00:00:00Z"
+  },
+  {
+    "id": 29,
+    "name": "User_29",
+    "email": "user29@example.com",
+    "score": 764.81,
+    "status": "pending",
+    "created_at": "2026-10-04T00:00:00Z"
+  },
+  {
+    "id": 30,
+    "name": "User_30",
+    "email": "user30@example.com",
+    "score": 493.67,
+    "status": "pending",
+    "created_at": "2026-02-27T00:00:00Z"
+  },
+  {
+    "id": 31,
+    "name": "User_31",
+    "email": "user31@example.com",
+    "score": 314.41,
+    "status": "active",
+    "created_at": "2026-01-30T00:00:00Z"
+  },
+  {
+    "id": 32,
+    "name": "User_32",
+    "email": "user32@example.com",
+    "score": 94.79,
+    "status": "active",
+    "created_at": "2026-09-06T00:00:00Z"
+  },
+  {
+    "id": 33,
+    "name": "User_33",
+    "email": "user33@example.com",
+    "score": 134.49,
+    "status": "active",
+    "created_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": 34,
+    "name": "User_34",
+    "email": "user34@example.com",
+    "score": 532.34,
+    "status": "inactive",
+    "created_at": "2026-11-07T00:00:00Z"
+  },
+  {
+    "id": 35,
+    "name": "User_35",
+    "email": "user35@example.com",
+    "score": 757.64,
+    "status": "inactive",
+    "created_at": "2026-12-20T00:00:00Z"
+  },
+  {
+    "id": 36,
+    "name": "User_36",
+    "email": "user36@example.com",
+    "score": 674.9,
+    "status": "active",
+    "created_at": "2026-07-11T00:00:00Z"
+  },
+  {
+    "id": 37,
+    "name": "User_37",
+    "email": "user37@example.com",
+    "score": 255.4,
+    "status": "inactive",
+    "created_at": "2026-02-02T00:00:00Z"
+  },
+  {
+    "id": 38,
+    "name": "User_38",
+    "status": "active"
+  },
+  {
+    "id": 39,
+    "name": "User_39",
+    "email": "user39@example.com",
+    "score": 80.28,
+    "status": "pending",
+    "created_at": "2026-11-20T00:00:00Z"
+  },
+  {
+    "id": 40,
+    "name": "User_40",
+    "email": "user40@example.com",
+    "score": 860.95,
+    "status": "active",
+    "created_at": "2026-02-06T00:00:00Z"
+  },
+  {
+    "id": 41,
+    "name": "User_41",
+    "email": "user41@example.com",
+    "score": 222.07,
+    "status": "pending",
+    "created_at": "2026-03-09T00:00:00Z"
+  },
+  {
+    "id": 42,
+    "name": "User_42",
+    "email": "user42@example.com",
+    "score": 477.9,
+    "status": "deleted",
+    "created_at": "2026-08-31T00:00:00Z"
+  },
+  {
+    "id": 43,
+    "name": "User_43",
+    "email": "user43@example.com",
+    "score": 436.7,
+    "status": "inactive",
+    "created_at": "2026-08-05T00:00:00Z"
+  },
+  {
+    "id": 44,
+    "name": "User_44",
+    "email": "user44@example.com",
+    "score": 676.56,
+    "status": "inactive",
+    "created_at": "2026-11-27T00:00:00Z"
+  },
+  {
+    "id": 45,
+    "name": "User_45",
+    "status": "active"
+  },
+  {
+    "id": 46,
+    "name": "User_46",
+    "email": "user46@example.com",
+    "score": 256.14,
+    "status": "deleted",
+    "created_at": "2026-04-08T00:00:00Z"
+  },
+  {
+    "id": 47,
+    "name": "User_47",
+    "email": "user47@example.com",
+    "score": 285.73,
+    "status": "pending",
+    "created_at": "2026-05-08T00:00:00Z"
+  },
+  {
+    "id": 48,
+    "name": "User_48",
+    "email": "user48@example.com",
+    "score": 554.77,
+    "status": "active",
+    "created_at": "2026-01-26T00:00:00Z"
+  },
+  {
+    "id": 49,
+    "name": "User_49",
+    "email": "user49@example.com",
+    "score": 969.21,
+    "status": "deleted",
+    "created_at": "2026-05-02T00:00:00Z"
+  },
+  {
+    "id": 50,
+    "name": "User_50",
+    "email": "user50@example.com",
+    "score": 865.92,
+    "status": "active",
+    "created_at": "2026-01-31T00:00:00Z"
+  },
+  {
+    "id": 51,
+    "name": "  User_51  ",
+    "email": "user51@example.com",
+    "score": 111.11,
+    "status": "active",
+    "created_at": "2026-02-01T00:00:00Z"
+  },
+  {
+    "id": 52,
+    "name": "User_52",
+    "email": "USER52@EXAMPLE.COM",
+    "score": 222.22,
+    "status": "active",
+    "created_at": "2026-02-02T00:00:00Z"
+  },
+  {
+    "id": 53,
+    "name": "User_53",
+    "email": "user53example.com",
+    "score": 333.33,
+    "status": "active",
+    "created_at": "2026-02-03T00:00:00Z"
+  },
+  {
+    "id": 54,
+    "name": "User_54",
+    "email": "user54@",
+    "score": 444.44,
+    "status": "active",
+    "created_at": "2026-02-04T00:00:00Z"
+  },
+  {
+    "id": 55,
+    "name": "User_55",
+    "email": " user55@example.com ",
+    "score": 555.55,
+    "status": "active",
+    "created_at": "2026-02-05T00:00:00Z"
+  },
+  {
+    "id": 56,
+    "name": "User_56",
+    "email": "user56@localhost",
+    "score": 666.66,
+    "status": "active",
+    "created_at": "2026-02-06T00:00:00Z"
+  },
+  {
+    "id": 57,
+    "name": "User_57",
+    "email": "user57@.com",
+    "score": 777.77,
+    "status": "active",
+    "created_at": "2026-02-07T00:00:00Z"
+  },
+  {
+    "id": 58,
+    "name": "User_58",
+    "email": "user58@example.",
+    "score": 888.88,
+    "status": "active",
+    "created_at": "2026-02-08T00:00:00Z"
+  },
+  {
+    "name": "NoId",
+    "email": "noid@example.com",
+    "score": 999.99,
+    "status": "active",
+    "created_at": "2026-02-09T00:00:00Z"
+  },
+  {
+    "id": 59,
+    "name": "   ",
+    "email": "user59@example.com",
+    "score": 111.11,
+    "status": "active",
+    "created_at": "2026-02-10T00:00:00Z"
+  },
+  {
+    "id": 60,
+    "name": "User_60",
+    "email": "user60@corp.io",
+    "score": 600.0,
+    "status": "active",
+    "created_at": "2026-02-11T00:00:00Z"
+  },
+  {
+    "id": 61,
+    "name": "User_61",
+    "email": "user61@mail.org",
+    "score": 610.0,
+    "status": "active",
+    "created_at": "2026-02-12T00:00:00Z"
+  },
+  {
+    "id": 62,
+    "name": "User_62",
+    "email": "user62@example.com",
+    "score": 620.0,
+    "status": "active",
+    "created_at": "2026-02-13T00:00:00Z"
+  },
+  {
+    "id": 63,
+    "name": "User_63",
+    "email": "user63@test.co",
+    "score": 630.0,
+    "status": "active",
+    "created_at": "2026-02-14T00:00:00Z"
+  },
+  {
+    "id": 64,
+    "name": "User_64",
+    "email": "user64@corp.io",
+    "score": 640.0,
+    "status": "  active  ",
+    "created_at": "2026-02-15T00:00:00Z"
+  },
+  {
+    "id": 65,
+    "name": "User_65",
+    "email": "user65@mail.org",
+    "score": 650.0,
+    "status": "active",
+    "created_at": "2026-02-16T00:00:00Z"
+  },
+  {
+    "id": 66,
+    "name": "User_66",
+    "email": "user66@example.com",
+    "score": 660.0,
+    "status": "active",
+    "created_at": "2026-02-17T00:00:00Z"
+  },
+  {
+    "id": 67,
+    "name": "User_67",
+    "email": "user67@example.com",
+    "score": 670.0,
+    "status": "active",
+    "created_at": "2026-02-18T00:00:00Z"
+  },
+  {
+    "id": 68,
+    "name": "User_68",
+    "email": "user68@test.co",
+    "score": 680.0,
+    "status": "active",
+    "created_at": "2026-02-19T00:00:00Z"
+  },
+  {
+    "id": 69,
+    "name": "User_69",
+    "email": "user69@example.com",
+    "score": 690.0,
+    "status": "active",
+    "created_at": "2026-02-20T00:00:00Z"
+  }
+]
